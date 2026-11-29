@@ -1,0 +1,25 @@
+body{
+    background-color: aquamarine;
+}
+
+#ms {
+    background-image: linear-gradient(to bottom , purple , coral );
+}
+
+.fact{
+    color: crimson;
+    background-color: aqua;
+}
+@keyframes sun {
+    from { 
+    background-color: yellow;    
+    }
+    to {
+      background-color: whitesmoke;
+    }
+}
+
+#star {
+    animation: sun 2s infinite alternate;
+    width: 100px;height: 100px; border-radius: 50%;
+}
